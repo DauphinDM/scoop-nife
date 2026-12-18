@@ -7,7 +7,7 @@
         "url": "https://github.com/DauphinDM/nife"
     },
     "url": "https://github.com/DauphinDM/nife/releases/download/v0.5.0/nife-0.5.0-windows-x64.zip",
-    "hash": "24287efe1abc2f4222a23fd0a86b3c1805bdaa2f8f54eb2b4e20f601d90368ce",
+    "hash": "39c4f7f5252cbcdababca4fb305da1ae64c702a523df57f8798bbe96c07bb70a",
     "bin": "bin\\nifec.exe",
     "checkver": {
         "github": "https://github.com/DauphinDM/nife"
